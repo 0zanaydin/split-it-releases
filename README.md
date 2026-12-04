@@ -4,7 +4,7 @@
 
 # Split It
 
-**Download only the parts of a YouTube video you need.**
+**YouTube video downloader for Windows: download only the parts of a video you need.**
 Split It is a free Windows app that cuts clips from long YouTube videos and live-stream recordings without downloading the whole video.
 
 [**⬇ Download Split It for Windows**](https://github.com/0zanaydin/split-it-releases/releases/latest/download/SplitIt-Setup.exe)
@@ -21,6 +21,22 @@ Windows 10 / 11 (64-bit) · Free · No ads
 - **Video or MP3:** choose the quality, or save the clip as audio only.
 - **Everything included:** ffmpeg and the download engine come with the installer; nothing else to set up.
 - **Automatic updates:** the app checks for new versions and updates itself.
+
+## How it works
+
+1. Paste a YouTube link. The video opens as a thumbnail filmstrip.
+2. Press **START** and **END** where you want the clip, then **Add to queue**. Repeat for as many clips as you like.
+3. Start the download. Only those ranges are downloaded, not the whole video.
+
+Keyboard: `Space` play · `B` start · `N` end · `E` add to queue · `←` `→` 5 seconds · `Ctrl` + mouse wheel zooms the filmstrip.
+
+Works with `youtube.com/watch`, `youtu.be`, `youtube.com/shorts`, `youtube.com/live` and `youtube.com/embed` links. Shorts download at their real resolution (1080x1920). You can clip recordings of finished live streams; Split It warns you if a stream is still live.
+
+**Privacy:** no account, no ads. Split It collects no personal data; apart from YouTube, it only connects to GitHub to check for updates.
+
+**Questions:** see the [FAQ](https://splitit.digital/sss/).
+
+Only clip videos you own or are allowed to download. Split It is not affiliated with YouTube or Google.
 
 ## Installation
 
